@@ -1,26 +1,5 @@
 In this small introduction we will learn how to use the software to create a hello world application.
 
-## Before creating a UI these are some of the concepts that you need to understand.
-* Make sure you know how to use the `pack`. Believe me it's simple. Resource [Pack Manager - Effbot](https://web.archive.org/web/20170516013555/http://effbot.org/tkinterbook/pack.htm).
-* Any widget can be added by dragging the corresponding button in the [Widget Pane](https://github.com/rigvedmaanas/CustomTkinterBuilder/wiki/Workspace) to the viewport
-![DragnDrop](https://github.com/rigvedmaanas/CustomTkinterBuilder/assets/77579661/f412a22e-1328-46e9-8f97-1be5829e2247)
-* Before changing the properties it must be selected. In order to select a widget just click on it.
-* Properties of a widget can be changed in the properties panel
-* Every property is divided into 4 categories (Geometry & Content, Styles, Arrangement, Layout)
-* There are 8 types of inputs.
-
-|Name   |Type  |Image  |
-|-------|-------|-------|
-|Spinbox|Number|![Screenshot 2024-05-03 at 6 20 14 PM](https://github.com/rigvedmaanas/CustomTkinterBuilder/assets/77579661/6b2c9c4c-077f-4c45-bfb7-55e5a7f8d481)|
-|Multiline Text Box|String/Text Supports Multiple Lines||
-|Singleline Text Box|String/Text Supports Single Line|![Screenshot 2024-05-03 at 6 22 33 PM](https://github.com/rigvedmaanas/CustomTkinterBuilder/assets/77579661/2a9326db-20ba-445c-92a1-48e15a474df2)|
-
-|Tuple Spinbox|Takes 2 numbers. Only used in `padx` and `pady`.||
-|Combo Box|Choose one from the option||
-|Color Input|Takes 2 colors (light/dark)||
-|List Box|Add Values to the list or delete them||
-
-
 ## Step - 1 | Launch
 
 * Launch Custom Tkinter Builder.
